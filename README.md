@@ -44,3 +44,5 @@ Planning something for yourself instead? See the sibling pack, First Ninety Days
 
 ## Licence
 Written by Chris, 360 Solutions Group. Licence: CC BY 4.0 (share and adapt, including commercially, with credit to "Chris, 360 Solutions Group").
+
+What this pack is for and how we will judge it: see `OBJECTIVE.md`.

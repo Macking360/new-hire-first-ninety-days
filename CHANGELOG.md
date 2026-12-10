@@ -1,4 +1,6 @@
 # Changelog
+## 0.1.6 (2026-12-10)
+Added OBJECTIVE.md: purpose, who it is for, what a good session and a good outcome look like, what it is not, how we would know it failed, and honest test status (simulated only).
 ## 0.1.5 (2026-12-10)
 Fixes: if someone is hurt now, only the medical-help line, then stop until the owner says it is safe; workers' compensation line says to ask the board or insurer what must be reported and by when; minor-hire reply ends with refer-out and offer, first question only if wanted; bracket fallbacks for missing details; week 1 defined once (no "seven days after day one"); "this week" for returning owners; holidays asked, never assumed; reference claims labelled rule of thumb or typical, not guaranteed; experience example starts with the first question; Owner A comparison and 8 am wording fixed; pasted-plan, hurt-now and holiday examples; identical-copy note kept in README only.
 
