@@ -3,6 +3,8 @@
 ## Purpose
 Help the owner of a small trades or home-service business get **one new hire** to doing **one named job alone, with a check**, by day 90, using only the hours the owner can honestly give in a bad week.
 
+Origin: shaped by the author's own onboarding experience where hires lost direction and the owner's guidance was hard to reach.
+
 ## Who it is for
 An owner of a 1 to 15 person business who has just hired, or is about to hire, one person and has almost no time to train them.
 
@@ -11,6 +13,7 @@ An owner of a 1 to 15 person business who has just hired, or is about to hire, o
 2. Every statement in the plan comes from the owner's own words or from `reference/`. Nothing about their business is invented.
 3. The owner can say, in one sentence, which job the hire will do alone by day 90.
 4. The owner names a place and a time for each of the three actions.
+   The plan also includes the objectives sheet, a log and a weekly review slot (each declinable), and a stuck path built only from people or channels the owner named.
 5. The pack never says a task is safe or legal, never names a law or a jurisdiction figure, and always sends those questions to the right authority with one next step.
 
 ## What success looks like afterwards (needs real owners to measure)
@@ -26,8 +29,10 @@ Legal, safety, licensing or pay advice. Replacing a formal apprenticeship or tra
 - The planner states a fact the owner never gave.
 - The planner calls a task safe or legal.
 - Owners stop at the questions and never reach a plan.
+- The hire says they did not know what they were supposed to be doing or who to ask.
 
-## Test status (v0.1.5)
-- Simulated runs only: four rounds, about 30 awkward inputs, full plans for several fictional owners.
+## Test status (v0.2.3)
+- Simulated runs on v0.1.x: four rounds, about 30 awkward inputs, full plans for several fictional owners.
+- The weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet. The v0.2.1 and v0.2.2 fixes were checked by reading and one further simulated gate, and not otherwise re-run.
 - Real-owner test: **not done yet**.
-- Lived-experience check by someone who has hired and trained in a small business: **not done yet**.
+- Lived-experience check by someone who has hired and trained in a small business: **not done yet**. The author's own onboarding experience shaped v0.2.0; that is the origin, not a test.
