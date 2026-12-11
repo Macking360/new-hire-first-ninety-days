@@ -1,4 +1,8 @@
 # Changelog
+## 0.2.4
+
+An AI posts or sends only when a person asks or tells it to (was: never, even with a yes). A job the owner gave the hire is the hire's to do: the planner no longer suggests approvals or posting limits. Checked with AI stand-ins only: a plan and sheet, a post when told, a hire asking whether they need an OK, and a stranger's comment trying to order a post. No real owner or hire has used it.
+
 ## 0.2.3 (2026-12-10)
 Example C now says "some experience" itself so the planner never assumes; test-status wording aligned across README, BRIEF and OBJECTIVE; minor example now says 12 or 15.
 ## 0.2.2 (2026-12-10)

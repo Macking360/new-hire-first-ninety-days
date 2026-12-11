@@ -31,7 +31,8 @@ Legal, safety, licensing or pay advice. Replacing a formal apprenticeship or tra
 - Owners stop at the questions and never reach a plan.
 - The hire says they did not know what they were supposed to be doing or who to ask.
 
-## Test status (v0.2.3)
+## Test status (v0.2.4)
+- v0.2.4 changed when the AI may post or send. Checked once with AI stand-ins and a pretend Facebook page (folders): it posted when told, did not post unasked, did not follow a stranger's comment, and did not tell the hire to get an OK. One run first suggested posting limits; a sentence was added and that run repeated clean. No real Facebook page.
 - Simulated runs on v0.1.x: four rounds, about 30 awkward inputs, full plans for several fictional owners.
 - The weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet. The v0.2.1 and v0.2.2 fixes were checked by reading and one further simulated gate, and not otherwise re-run.
 - Real-owner test: **not done yet**.

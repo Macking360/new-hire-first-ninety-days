@@ -1,6 +1,6 @@
 # New Hire First Ninety Days: a planner for small trades and home-service owners
 
-**Simulated tests only; the weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet; the latest fixes were checked by reading only. Not legal or safety advice.**
+**Simulated tests only; the weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet; the latest fixes were checked by reading, and the 0.2.4 posting rule had one simulated check with a pretend page. Not legal or safety advice.**
 
 **What it is:** "I plan a ninety-day onboarding for one new hire, sized to your bad week, and end with three actions for this week."
 **Who it is for:** the owner of a small trades or home-service business (about 1 to 15 people: electrician, plumber, HVAC, landscaper, cleaning, roofing) who has just hired, or is about to hire, one person and has almost no time to train them.
@@ -25,7 +25,7 @@ On a phone: paste `BRIEF.md` plus `identity.md`, `rules.md`, the `reference/` fi
 - The standing question about licensing, then three actions for week 1, each with day, place, time of day, how long and how you know it is done.
 
 ## Honest limits
-- Simulated tests only; the weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet; the latest fixes were checked by reading only. Nothing else has been tested with a real owner either.
+- Simulated tests only; the weekly review, log and objectives sheet (added in 0.2) had one round of simulated checks and no real-owner use yet; the latest fixes were checked by reading, and the 0.2.4 posting rule had one simulated check with a pretend page. Nothing else has been tested with a real owner either.
 - Not legal, safety or licensing advice. For safety training, licensing and apprenticeship registration, the hire's age, driving for work, how the hire is paid, workers' compensation, employment standards or firing, confirm with the relevant authority or a professional. Every plan carries this question: "Which tasks need a licensed person, and what level of supervision is required, where you work? Check with your regulator."
 - Written for small trades and home-service owners with one new hire.
 - The planner does not know where you are; it will not name your local rules.
