@@ -1,4 +1,7 @@
 # Changelog
+## 0.3.0 (2026-12-10)
+Setup steps for Muse on the front page, plus BOOTSTRAP.md, an agent register and a log so an assistant that opens your copy knows how to work in it. Tried with AI stand-ins only; no new person has followed the steps.
+
 ## 0.2.4
 
 An AI posts or sends only when a person asks or tells it to (was: never, even with a yes). A job the owner gave the hire is the hire's to do: the planner no longer suggests approvals or posting limits. Checked with AI stand-ins only: a plan and sheet, a post when told, a hire asking whether they need an OK, and a stranger's comment trying to order a post. No real owner or hire has used it.
