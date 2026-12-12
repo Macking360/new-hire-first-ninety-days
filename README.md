@@ -16,22 +16,22 @@ GitHub is a free website that keeps a folder of files and every change made to i
 
 Use your phone's web browser (or a computer), not the GitHub app. If a button below is missing on a phone, turn on **Desktop site** in the browser menu.
 
-1. Make a free account at https://github.com/signup.
-2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours.
-3. Copy your copy's web address from the top of the browser. Tell Muse: `Make an SSH key for my GitHub repository at ADDRESS. Show me only the public key.` Put your address where it says ADDRESS.
+1. Make a free account at https://github.com/signup and confirm your email.
+2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
+3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it.
+4. When asked which repositories it may use, choose **Only select repositories** and pick your new copy, nothing else.
+5. Tell Muse: `Open my repository NAME, read BOOTSTRAP.md and follow it.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
+6. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
 
-   A key is like a password made just for Muse. The public half is safe to paste; Muse keeps the private half.
-4. On your copy: **Settings** (it may be behind **...**), then **Deploy keys** on the left, then **Add deploy key**. Title it Muse. Paste only the line that starts with `ssh-`, tick **Allow write access**, press **Add key**.
-5. Tell Muse: `Clone my repository at ADDRESS, read BOOTSTRAP.md and follow it.`
-6. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save and push your changes, and tell me any error.`
+Never paste a password, code or token into a chat or a file. To disconnect, open your GitHub settings, then **Applications**, and remove Muse.
 
-Add the key only on your copy's **Deploy keys** page, not in your account settings, even if GitHub suggests it. There it lets Muse change anything in that one repo and nothing else on your account. Delete it on the same page to disconnect. Never paste a password or a private key into a chat or a file.
+**If Muse cannot connect that way,** tell it: `Use a deploy key for my repository instead, and walk me through it.` Add the key only on your copy's own **Settings**, **Deploy keys** page, never in your account settings.
 
 **Coming back:** tell Muse `Pull my repository, read BOOTSTRAP.md and AGENTS.md, and carry on.` It does nothing until you message it, unless you set up a scheduled run.
 
 **Other assistants:** with Claude Code or Codex, open your copy on a computer and say `Read BOOTSTRAP.md and follow it.` A chat app that cannot connect can still help; see below.
 
-**Honest status:** this kind of connection works on the author's own setup. Nobody new has followed these steps yet. Stuck? Send a screenshot to whoever sent you this.
+**Honest status:** the connector steps come from Muse's own description of itself. Nobody has followed them from start to finish yet. Stuck? Send a screenshot to whoever sent you this.
 
 ## How to use it
 1. Read `FRONT-DOOR.md` once.

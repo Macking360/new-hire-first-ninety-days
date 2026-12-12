@@ -2,7 +2,7 @@
 
 One folder per agent, one file per month: `log/muse@work-fb/2026-12.md`.
 Write only in your own folder, so two agents never overwrite each other.
-Add lines at the bottom. Never edit an old line; write a new one that corrects it.
+Add lines at the bottom. Never edit an old line's meaning; write a new one that corrects it. A line with a broken format (missing field, bad time) may be fixed in place; add a `note` saying which line you fixed.
 
 One line per entry, seven fields separated by ` | ` (never use `|` inside one):
 
@@ -10,12 +10,27 @@ One line per entry, seven fields separated by ` | ` (never use `|` inside one):
 - time | your ID | kind | what | target | approval | result
 ```
 
+Working alone? You only ever write one `note` (the attestation), then `request`, `changed`, `ran`, `left` and, for outside actions,
+`claim` and `action`. `handoff` and `done` exist only for when the owner adds a second assistant.
+
 - **time:** with its zone, `2026-12-14T09:05-08:00`. Read it from the computer. If
   you cannot, use `T00:00Z` with the date and write "time unknown" in the result.
 - **kind:** `request` (what you were asked), `reply`, `note`, `claim` (about to
   do), `action` (did something outside the repo), `handoff` (target is another
   agent's ID), `done` (finished a handoff; repeat its "what")
 - **approval:** who asked or told you, and when. Required for `action`; otherwise `-`
+
+For a session on the owner's own computer, also write these, so the owner can see afterwards
+what happened without reading the chat:
+
+- `request`: what you were asked, in the owner's words
+- `changed`: what you changed; put the file paths in `target`, separated by commas
+- `ran`: a command or script you ran (`what`), and how it ended (`result`)
+- `left`: what you did not do or could not check, and why
+
+**This log is plain text and stays on this computer.** It works offline. Nothing in it is sent
+anywhere unless the owner chooses to share it; sharing it is a separate yes, and a summary for the
+Collective is a different, shorter thing (see `_config/summary.md` in the starter).
 
 Example:
 

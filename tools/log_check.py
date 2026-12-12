@@ -3,7 +3,8 @@
     python tools/log_check.py
 
 Exit 1 if anything is wrong: a badly formed line, an agent not in the register,
-an outside action with no approval, or the same action done twice.
+an outside action with no approval, the same action done twice, or an attestation
+that is unsigned or not recorded in the log.
 TIMELINE.md is generated; never edit it by hand.
 """
 
@@ -13,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"request", "reply", "note", "claim", "action", "handoff", "done"}
+KINDS = {"request", "reply", "note", "claim", "action", "handoff", "done", "changed", "ran", "left"}
 
 
 def registered():
@@ -32,7 +33,7 @@ def read_log(ids):
             where = f"{path.relative_to(ROOT).as_posix()}:{number}"
             fields = [f.strip() for f in line[2:].split("|")]
             if len(fields) != 7:
-                problems.append(f"{where}: needs 7 fields, has {len(fields)}")
+                problems.append(f"{where}: needs 7 fields, has {len(fields)} (fix the format in place and add a note line saying so)")
                 continue
             when, agent, kind, what, target, approval, result = fields
             try:
@@ -56,6 +57,7 @@ def read_log(ids):
                 problems.append(f"{where}: handoff target must be an agent ID, not '{target}'")
             entries.append((moment, when, agent, kind, what, target, approval, result))
     entries.sort(key=lambda e: e[0])
+    problems += attestation_problems(entries)
     done_once = {}
     for _, when, agent, kind, what, target, _, _ in entries:
         if kind == "action":
@@ -64,6 +66,21 @@ def read_log(ids):
                 problems.append(f"done twice: '{what}' on {target}: {done_once[key]} and {agent} {when}")
             done_once[key] = f"{agent} {when}"
     return entries, problems
+
+
+def attestation_problems(entries):
+    path = ROOT / "ATTESTATION.md"
+    text = path.read_text(encoding="utf-8-sig") if path.exists() else ""
+    signed = bool(text) and "[not signed]" not in text
+    marks = [e for e in entries if e[3] == "note" and "attestation" in e[4].lower()]
+    recorded = bool(marks)
+    if entries and not signed:
+        return ["ATTESTATION.md is not signed, but the log has lines: ask the owner, sign it, then log it"]
+    if signed and not recorded:
+        return ["ATTESTATION.md is signed but no log line records it: add a `note` line 'attestation signed'"]
+    if marks and entries[0] is not marks[0] and "late" not in marks[0][7].lower():
+        return ["the attestation line must be the first line in the log (if you signed earlier, write its result as 'recorded late')"]
+    return []
 
 
 def waiting(entries):

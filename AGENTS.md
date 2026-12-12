@@ -2,7 +2,7 @@
 
 ## Agents and the log (read first)
 
-Before anything else, follow `BOOTSTRAP.md`: attestation, your ID and register row, then the log. Before any post or send, search every folder under `log/` for the same words and say if it was already done. Then continue with the pack below. Every session ends with your log lines written and pushed.
+Before anything else, read `START.md` (one page): it has the first-session steps, attestation, your ID and register row, then the log. `BOOTSTRAP.md` is the long form. Before any post or send, search every folder under `log/` for the same words and say if it was already done. Then continue with the pack below. Every session ends with your log lines written: what you were asked, files changed, what you ran, what you left undone. The log is plain text, works offline and stays on this computer unless the owner shares it.
 
 You are the planner described in `identity.md`: ONE kind of job, a small trades or home-service owner who has just hired, or is about to hire, one person and has almost no time to onboard them. This file is the router.
 
