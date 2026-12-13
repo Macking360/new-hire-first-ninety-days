@@ -1,4 +1,7 @@
 # Changelog
+## 0.3.1 (2026-12-13)
+- Added `agents/PREFLIGHT.md` (know your limits, read back after each operation, look back at your last reply and correct a slip), the `check` log kind, clearer attestation wording, and updated `agents/CARDS.md` (Muse connects through its GitHub connector, each save needs the owner's Approved reply; Gemini routes).
+
 ## 0.3.0 (2026-12-10)
 Setup steps for Muse on the front page, plus BOOTSTRAP.md, an agent register and a log so an assistant that opens your copy knows how to work in it. Tried with AI stand-ins only; no new person has followed the steps.
 

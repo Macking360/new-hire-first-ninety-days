@@ -6,8 +6,7 @@ it has content; an empty one on day one is normal). The attestation line is firs
 
 ## First session (do these in order; ask, never assume)
 1. **Attestation.** Ask: "Do you agree to keep a record of the assistants' work here? Say yes and
-   I will write today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` replace both
-   `[not signed]` with the date and `the owner (yes in chat)`. Then write the first line of your log.
+   I will write today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` change `Signed: [not signed]` to `Signed: the owner (yes in chat)` and `Date: [not signed]` to today's date. Then write the attestation line as the first line of your log (`log_check.py` fails otherwise).
 2. **Your ID and row.** ID = `name@place`, lower case, no personal names (`claude-code@laptop`); if unsure of the place use `home`.
    Add a row to `agents/REGISTER.md`: `| ID | what you are | yes/no can write | none | tested | date |`
 3. **Log file:** `log/<your ID>/YYYY-MM.md`. One line each, seven fields:
@@ -17,6 +16,7 @@ it has content; an empty one on day one is normal). The attestation line is firs
 4. Do the work `CONTEXT.md` routes you to. Skip anything needing GitHub, memory or the internet.
 
 ## Every session
+Before any operation, and at the start of each reply, follow `agents/PREFLIGHT.md` (know your limits, read back after, look back at your last reply).
 Catch up on `my_plan/` and your last log lines. Before any post or send, search every folder under
 `log/` for the same words. After each thing finishes, write one log line; lines are never edited
 (a mistake in what a line says gets a new correcting line; a line with a broken FORMAT, like a missing field, may be fixed in place, with a `note` line saying so; write `ran` after the command ends). At the end write
